@@ -109,23 +109,62 @@ export const projects = [
     id: 3,
     title: "Weather Dashboard",
     description: "A beautiful weather dashboard with location-based forecasts and interactive maps.",
-    longDescription: "A responsive weather application that provides detailed forecasts, weather maps, and location-based recommendations. Features include 7-day forecasts, hourly updates, and interactive weather visualizations.",
-    technologies: ["React", "OpenWeather API", "Chart.js", "Tailwind CSS"],
+    longDescription: "A stunning and professional weather dashboard application featuring real-time weather data from OpenWeatherMap API. The application showcases beautiful animated backgrounds that change based on weather conditions, including dynamic gradients, floating planets, drifting clouds, and weather-specific animations like rain and snow effects. Built with vanilla JavaScript and modern CSS, it provides instant weather information for any city worldwide with a sleek glassmorphism design. Features include responsive design, smooth animations, comprehensive weather details (temperature, humidity, pressure, wind speed, visibility), and dynamic theme switching based on weather conditions.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "OpenWeather API", "Animations", "Responsive Design"],
     image: "/images/project3.jpg",
-    github: "https://github.com",
-    live: "https://example.com",
+    github: "https://github.com/Tshepo123456/Weather-Dashboard",
+    live: "file:///c:/default/Weather-dashboard/index.html",
     featured: false,
+    viewDetailsContent: {
+      title: "Weather Dashboard - Full Details",
+      sections: [
+        {
+          heading: "Overview",
+          content: "A professional weather application that provides real-time weather information with beautiful animated visual effects. The dashboard dynamically adapts its theme and animations based on the current weather conditions."
+        },
+        {
+          heading: "Key Features",
+          features: [
+            "Real-time weather data from OpenWeatherMap API",
+            "Dynamic background animations based on weather type",
+            "Animated planets, clouds, stars, and weather effects",
+            "Responsive design for desktop and mobile devices",
+            "Glassmorphism UI design with modern styling",
+            "Smooth transitions and interactive animations",
+            "Comprehensive weather information display",
+            "Search functionality for any city worldwide"
+          ]
+        },
+        {
+          heading: "Weather Conditions Supported",
+          conditions: [
+            "Clear sky with sunny gradient",
+            "Cloudy with blue gradient",
+            "Rain with animated raindrops",
+            "Drizzle with light rain animation",
+            "Thunderstorms with dark theme",
+            "Snow with falling snowflake animation",
+            "Mist and fog with atmospheric effects",
+            "Dust and haze with brown tones"
+          ]
+        },
+        {
+          heading: "Technical Implementation",
+          content: "Built using vanilla HTML5, CSS3, and JavaScript without any frameworks, ensuring fast loading and minimal dependencies. Features advanced CSS animations, fetch API integration, and responsive media queries for optimal viewing across all devices."
+        }
+      ]
+    },
   },
   {
     id: 4,
-    title: "Social Media Analytics",
-    description: "Analytics platform for tracking social media performance and engagement metrics.",
-    longDescription: "A comprehensive analytics dashboard that aggregates data from multiple social media platforms. Provides insights into engagement rates, follower growth, content performance, and optimal posting times.",
-    technologies: ["Next.js", "Python", "PostgreSQL", "Chart.js", "AWS"],
+    title: "Advanced Calculator Application",
+    description: "Professional-grade calculator with intuitive UI and comprehensive mathematical operations.",
+    longDescription: "A feature-rich calculator application built with vanilla JavaScript and modern CSS. This professional-grade tool supports basic arithmetic operations, decimal calculations, sign toggling, and keyboard input for enhanced user experience. The application features a sleek gradient interface with responsive design, smooth animations, and error-free calculations. Perfect demonstration of DOM manipulation, event handling, and state management in JavaScript. Includes touch-friendly buttons and full keyboard support for both desktop and mobile users.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design", "Event Handling"],
     image: "/images/project4.jpg",
-    github: "https://github.com",
-    live: "https://example.com",
-    featured: false,
+    github: "https://github.com/Tshepo123456/WEEK4-FNB-PROJECT",
+    live: "https://example.com/calculator",
+    featured: true,
   },
   {
     id: 5,
@@ -140,14 +179,14 @@ export const projects = [
   },
   {
     id: 6,
-    title: "API Gateway",
-    description: "Microservices API gateway with authentication, rate limiting, and request routing.",
-    longDescription: "A scalable API gateway solution that handles authentication, rate limiting, request routing, and load balancing. Built to support microservices architecture with monitoring and logging capabilities.",
-    technologies: ["Node.js", "Express", "Redis", "Docker", "Kubernetes"],
+    title: "Contact Book Management System",
+    description: "A full-featured contact management application with API integration for F&B operations.",
+    longDescription: "A comprehensive contact management system built for Food & Beverage operations. Features include adding, editing, and deleting contacts with avatar uploads, real-time synchronization with RESTful API, and secure API key authentication. The application provides an intuitive interface for managing business contacts with persistent storage.",
+    technologies: ["HTML", "JavaScript", "REST API", "localStorage", "File Upload"],
     image: "/images/project6.jpg",
-    github: "https://github.com",
-    live: "https://example.com",
-    featured: false,
+    github: "https://github.com/Tshepo123456/WEEK5-FNB-PROJECT",
+    live: "https://mysite.itvarsity.org/api/ContactBook/",
+    featured: true,
   },
 ];
 
@@ -171,7 +210,7 @@ export const experience = [
     company: "Digital Solutions Ltd.",
     role: "Full Stack Developer",
     duration: "2021 - 2023",
-    location: "San Francisco, CA",
+    location: "Mpumalanga Nelspruit, MP",
     description: "Developed and maintained multiple client projects, focusing on user experience and performance optimization.",
     achievements: [
       "Built 10+ production applications from scratch",
@@ -185,7 +224,7 @@ export const experience = [
     company: "StartupXYZ",
     role: "Frontend Developer",
     duration: "2020 - 2021",
-    location: "New York, NY",
+    location: "Centurion, GP",
     description: "Focused on building responsive and interactive user interfaces for web applications.",
     achievements: [
       "Developed reusable component library used across 5 projects",

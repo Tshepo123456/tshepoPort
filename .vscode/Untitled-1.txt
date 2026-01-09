@@ -1,0 +1,11 @@
+{
+  id: 7,  // Increment the ID
+  title: "Your Project Title",
+  description: "Short description (what shows in the list)",
+  longDescription: "Detailed description (what shows in view details)",
+  technologies: ["Technology1", "Technology2", "Technology3"],
+  image: "/images/projectX.jpg",
+  github: "https://github.com/yourrepo",
+  live: "https://your-project-url.com",
+  featured: true,  // Set to true if you want it featured prominently
+}

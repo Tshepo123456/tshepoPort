@@ -112,6 +112,49 @@ export function Projects() {
                               </DialogDescription>
                             </DialogHeader>
                             <div className="space-y-4 mt-4">
+                              {/* Additional View Details Content */}
+                              {(project as any).viewDetailsContent && (
+                                <div className="space-y-4 border-t border-primary/20 pt-4">
+                                  {(project as any).viewDetailsContent.sections?.map(
+                                    (section: any, idx: number) => (
+                                      <div key={idx}>
+                                        <h4 className="text-lg font-semibold text-white mb-2">
+                                          {section.heading}
+                                        </h4>
+                                        {section.content && (
+                                          <p className="text-gray-300 text-sm mb-2">
+                                            {section.content}
+                                          </p>
+                                        )}
+                                        {section.features && (
+                                          <ul className="list-disc list-inside space-y-1 text-gray-300 text-sm">
+                                            {section.features.map(
+                                              (feature: string, i: number) => (
+                                                <li key={i}>{feature}</li>
+                                              )
+                                            )}
+                                          </ul>
+                                        )}
+                                        {section.conditions && (
+                                          <div className="grid grid-cols-2 gap-2">
+                                            {section.conditions.map(
+                                              (condition: string, i: number) => (
+                                                <div
+                                                  key={i}
+                                                  className="bg-primary/10 border border-primary/20 rounded px-2 py-1 text-gray-300 text-xs"
+                                                >
+                                                  {condition}
+                                                </div>
+                                              )
+                                            )}
+                                          </div>
+                                        )}
+                                      </div>
+                                    )
+                                  )}
+                                </div>
+                              )}
+
                               <div>
                                 <h4 className="text-lg font-semibold text-white mb-2">
                                   Technologies Used
